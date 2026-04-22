@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: arista_eos_nikhil
+  annotations:
+    github.com/project-slug: test-ee-builder-repos-3/arista_eos_nikhil
+spec:
+  type: other
+  lifecycle: unknown
+  owner: aap-admins
